@@ -8,7 +8,7 @@ here to bring comfort to those that need it!
 Heavily a Pokémon Creepypasta (PokePasta) fan! don't be shy to talk about it with me! (looking for more people who know it so plzplzplzplz) :<
 i have other interest too!
 
-Interested in: Pokepasta, Pokemon, Bleach(anime), Danganronpa, RainCode, Deltarune, and MLP!
+Interested in: Pokepasta, Pokemon, FNF, Bleach(anime), Danganronpa, RainCode, Deltarune, and MLP!
 
 i have a hard time understanding some people (esp those who have mental conditions so please be paitent with me :< i try my best to understand yall..)
 
